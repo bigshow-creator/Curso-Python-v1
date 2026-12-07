@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>PyAprende · Python de cero a profesional</title>
+  <meta name="description" content="Aprende Python escribiendo código real: teoría breve, ejemplos editables y retos con pruebas automáticas. Todo corre en tu navegador.">
+  <meta name="theme-color" content="#eef1f6">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="PyAprende">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <script>
+    /* Aplica el tema guardado antes de pintar (evita parpadeo). */
+    try {
+      var t = JSON.parse(localStorage.getItem("pyaprende.v1") || "{}").theme;
+      if (t === "dark" || t === "light") document.documentElement.dataset.theme = t;
+    } catch (e) {}
+  </script>
+  <link rel="stylesheet" href="/static/css/app.css">
+</head>
+<body>
+  <header class="appbar">
+    <div class="appbar-in">
+      <a class="back" id="back" href="#/" aria-label="Volver al temario" hidden></a>
+      <a class="brand" href="#/" aria-label="PyAprende, inicio">
+        <span class="logo" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 7l6 5-6 5"/><path d="M13 18h6"/></svg></span>
+        <span class="brand-name">PyAprende</span>
+      </a>
+      <div class="appbar-right">
+        <button id="pill" class="pill" type="button" data-state="loading" aria-live="polite">
+          <span class="dot" aria-hidden="true"></span><span class="txt">Cargando Python…</span>
+        </button>
+        <button id="theme" class="icon-btn" type="button" aria-label="Cambiar entre modo claro y oscuro"></button>
+      </div>
+    </div>
+  </header>
+
+  <main id="view" tabindex="-1"><p class="boot">Cargando temario…</p></main>
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+  <noscript><p class="boot">PyAprende necesita JavaScript para ejecutar Python en tu navegador.</p></noscript>
+  <script src="/static/js/app.js"></script>
+</body>
+</html>

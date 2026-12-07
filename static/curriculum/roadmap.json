@@ -1,0 +1,10 @@
+[
+  { "number": 1, "title": "Fundamentos desde cero", "subtitle": "Variables, tipos de datos, print e input" },
+  { "number": 2, "title": "Lógica y control de flujo", "subtitle": "Operadores, if/elif/else, for y while" },
+  { "number": 3, "title": "Estructuras de datos", "subtitle": "Listas, tuplas, diccionarios, sets y comprensiones" },
+  { "number": 4, "title": "Funciones y modularidad", "subtitle": "Parámetros, *args/**kwargs, alcance y lambda" },
+  { "number": 5, "title": "Errores, archivos y formatos", "subtitle": "try/except, JSON y CSV" },
+  { "number": 6, "title": "Programación Orientada a Objetos", "subtitle": "Clases, objetos, herencia y encapsulamiento" },
+  { "number": 7, "title": "Python moderno y buenas prácticas", "subtitle": "Type hints, entornos virtuales, APIs y testing" },
+  { "number": 8, "title": "Proyecto Final Integrador", "subtitle": "Una aplicación práctica completa" }
+]
